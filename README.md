@@ -24,7 +24,7 @@ Building on-chain analytics for Ethereum: wallet feature engineering, unsupervis
 
 ###  Contact
 - LinkedIn: https://www.linkedin.com/in/vedant-jagdish-khairnar-500967317/  
-- Email: khairnarvjk47@gmail.com
+- Email: vedant.khairnar47@gmail.com
 
 ---
 
