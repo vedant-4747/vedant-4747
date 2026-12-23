@@ -1,3 +1,4 @@
+# 💫 About Me:
 👋 Hey, I'm Vedant Jagdish Khairnar — a Computer Engineering student, developer, researcher, and national-level fencer from Pune, India.<br><br>💡 I enjoy understanding how things work, finding patterns in complexity, and turning ideas into practical software and data-driven solutions.<br><br>🔭 My work spans software engineering, full-stack development, data science, machine learning, cloud computing, and blockchain technologies.<br><br>🚀 I've built everything from C++ applications and financial analytics dashboards to real-time data pipelines, intelligent anomaly detection systems, and full-stack monitoring platforms.<br><br>🔬 I've explored research in quantum-resistant blockchain consensus, explainable AI, and distributed systems, alongside hands-on experience as a Data Science Intern.<br><br>🌱 Currently deepening my understanding of scalable systems, backend engineering, cloud architecture, generative AI, and modern software development practices.<br><br>👯 Open to collaborating on meaningful software, open-source projects, AI-powered applications, FinTech, data engineering, and emerging technologies.<br><br>💬 Ask me about Python, C++, SQL, DSA, full-stack development, machine learning, data analytics, or blockchain.<br><br>🤺 Beyond code, I've represented SPPU at the All India Inter-University Fencing Championships, bringing the same discipline, adaptability, and competitive spirit to engineering.<br><br>⚡ Give me a complex problem, a curious mind, and room to experiment — that's where I do my best work.
 
 
@@ -14,10 +15,7 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vedant-4747&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 ---
-[![](https://komarev.com/ghpvc/?username=vedant-4747&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=vedant-4747&icon=1&color=1)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
